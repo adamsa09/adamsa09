@@ -1,6 +1,6 @@
 # Adam Sarhan
 
-📍 Montreal, QC &nbsp;|&nbsp; 📧 adam_sar09@outlook.com &nbsp;|&nbsp;
+📍 Montreal, QC &nbsp;|&nbsp; 📧 adam.sarhan@outlook.com &nbsp;|&nbsp;
 
 ---
 
