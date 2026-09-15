@@ -10,7 +10,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -40,15 +40,15 @@
 
 ### Robotic Dog
 A proof-of-concept quadruped robot with **3 DoF per leg**.
-- **C++** on an ESP32 for real-time motor control
-- Full inverse kinematics for foot coordinate resolution
-- Linear interpolation for trotting gait smoothing
+- **C** on an ESP32 for real-time motor control
+- **Python** computer vision running on a Raspberry Pi
+- Full inverse kinematics & gait using linear interpolation
 - Fully modeled in CAD, manufactured with 3D printing & outsourced PCBs
 
 ### Sun-Tracking Solar Panel
-A solar-powered weather station that autonomously orients itself toward the sun.
-- **C++** on an ESP32
-- Designed in CAD, 3D printed housing
+A solar-powered weather station that always points to the sun, ensuring optimal energy efficiency.
+- **C** on an ESP32
+- Designed in CAD, manufactured using 3D printing
 
 ### Alkalac — *2nd Place, Provincial Engineering Competition & finalist for Hydro-Québec science fair*
 A fully autonomous system that neutralizes acidic bodies of water.
@@ -57,21 +57,22 @@ A fully autonomous system that neutralizes acidic bodies of water.
 - **Won second place at Odyssée de l'Objet**
 - **Finalist in the Hydro-Québec science fair (ongoing)**
 
-### Trading Simulator
-A web-based stock trading simulator with real-time prices.
-- CRUD API built with **Django**
-- Integrated **Yahoo Finance API** for live market data
-- Currently building frontend using Next.JS
-
 ---
 
 ## Experience
 
-**Website Developer & Administrator** — *SDG Network's Advanced Air Mobility* `Jul – Nov 2025`  
-Built a clean, fully responsive website using vanilla HTML, CSS, and JavaScript. Managed hosting and automated deployment syncing with version control. Applied concepts in Linux on the server, SSH, shell scripting & robust version control.
+**Freelance Web Developer** — *Full Stack Website Developer & Administrator* `Jul 2025 – Present`  
+- **Website Development**: Worked with **Next.js** to build fully responsive websites
+- **Networking, Content Management System & Site Administration**: Managed the hosted website, integrated content management software and implemented systems to automate synchronizing with version control software
+- **E-Commerce**: Implemented e-commerce systems using the **Medusa.js** framework & **Stripe**
+- **Clients**: including government-funded organizations ($20M+ in funding) and local clothing brands
 
-**Freelance Software Developer** `Jan 2021, Mar 2022`  
-Five-star rated developer building Discord bots for online communities using **Node.js** and the discord.js API. Integrated external APIs and persistent data storage.
+**Freelance Software Developer** `Jan 2021 – Mar 2022`  
+Five-star rated freelance software developer building chatbot solutions for online communities.
+- **Node.js**: Used Node.js to create Discord bots using the discord.js API
+- **APIs**: Implemented various APIs into chatbots, allowing users to interact with external data
+- **Persistent systems**: Integrated secure persistence systems to store user data
+- **Hosting**: Learned the foundations of running a Node.js application in a production environment
 
 ---
 
