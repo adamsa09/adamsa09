@@ -2,6 +2,8 @@
 
 📍 Montreal, QC &nbsp;|&nbsp; 📧 adam.sarhan@outlook.com &nbsp;|&nbsp;
 
+I'm a Pure and Applied Sciences student at John Abbott College. I design robots in Onshape and write their firmware, and I build websites for clients.
+
 ---
 
 ## Tech Stack
@@ -11,6 +13,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -30,7 +33,7 @@
 **Hardware**
 
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![KiCAD](https://img.shields.io/badge/Onshape-4CAF50?style=flat-square&logo=onshape&logoColor=white)
+![Onshape](https://img.shields.io/badge/Onshape-4CAF50?style=flat-square&logo=onshape&logoColor=white)
 ![KiCAD](https://img.shields.io/badge/KiCAD-314CB0?style=flat-square&logo=kicad&logoColor=white)
 ![3D Printing](https://img.shields.io/badge/3D_Printing-grey?style=flat-square&logo=printables&logoColor=white)
 
@@ -38,57 +41,54 @@
 
 ## Projects
 
-### Robotic Dog
-A proof-of-concept quadruped robot with **3 DoF per leg**.
-- **C** on an ESP32 for real-time motor control
-- **Python** computer vision running on a Raspberry Pi
-- Full inverse kinematics & gait using linear interpolation
-- Fully modeled in CAD, manufactured with 3D printing & outsourced PCBs
+### [Robot dog](https://github.com/adamsa09/robot-dog)
+A 3D-printed quadruped with 12 servos, 3 per leg, built with Lucas Dauth.
+- I designed the body in Onshape, and Lucas modelled the legs. The legs are on their second design, a double-parallelogram linkage that replaced a belt drive.
+- My C++ firmware on an ESP32 does the inverse kinematics and a trot gait, and it drives the servos through a PCA9685 over I2C. A PS5 controller sets its walking speed.
+- I designed its power and control PCB in KiCad, with a 6.8 V servo rail sized for 20 A. The board is fabricated and working.
 
-### Sun-Tracking Solar Panel
-A solar-powered weather station that always points to the sun, ensuring optimal energy efficiency.
-- **C** on an ESP32
-- Designed in CAD, manufactured using 3D printing
+### Sun-tracking solar panel
+A solar-powered weather station whose panel turns to follow the sun.
+- An ESP32 runs the tracking.
+- I designed it in CAD and 3D printed it.
 
-### Alkalac — *2nd Place, Provincial Engineering Competition & finalist for Hydro-Québec science fair*
-A fully autonomous system that neutralizes acidic bodies of water.
-- Scalable, minimal human intervention
-- Clean data dashboard for monitoring
-- **Won second place at Odyssée de l'Objet**
-- **Finalist in the Hydro-Québec science fair (ongoing)**
+### [Alkalac](https://github.com/adamsa09/alkalac): 2nd place at Odyssée de l'Objet
+A floating, solar-powered unit that checks a lake's pH and adds crushed limestone when the pH drops below 6.5. Built with Lucas Dauth.
+- An ESP32 reads a pH sensor and runs a NEMA23 stepper that turns a worm screw to dose the limestone.
+- The ESP32 also serves a web dashboard with live pH and the dosing history.
+- Finalist at the Hydro-Québec science fair (ongoing).
 
 ---
 
 ## Experience
 
-**Freelance Web Developer** — *Full Stack Website Developer & Administrator* `Jul 2025 – Present`  
-- **Website Development**: Worked with **Next.js** to build fully responsive websites
-- **Networking, Content Management System & Site Administration**: Managed the hosted website, integrated content management software and implemented systems to automate synchronizing with version control software
-- **E-Commerce**: Implemented e-commerce systems using the **Medusa.js** framework & **Stripe**
-- **Clients**: including government-funded organizations ($20M+ in funding) and local clothing brands
+**Freelance full-stack web developer** `Jul 2025 – Present`
+- I build responsive websites with **Next.js** and manage the hosted sites.
+- I set up a content management system that syncs with the site's Git repo.
+- I built online stores with **Medusa.js** and **Stripe**.
+- My clients include a government-funded organization with more than $20M in funding, and local clothing brands.
 
-**Freelance Software Developer** `Jan 2021 – Mar 2022`  
-Five-star rated freelance software developer building chatbot solutions for online communities.
-- **Node.js**: Used Node.js to create Discord bots using the discord.js API
-- **APIs**: Implemented various APIs into chatbots, allowing users to interact with external data
-- **Persistent systems**: Integrated secure persistence systems to store user data
-- **Hosting**: Learned the foundations of running a Node.js application in a production environment
+**Freelance software developer** `Jan 2021 – Mar 2022`
+I built Discord bots for online communities and kept a five-star rating.
+- I wrote the bots in **Node.js** with the discord.js API, and connected them to outside APIs so users could pull in external data.
+- I saved user data so it persisted between restarts, and ran the bots in production.
 
 ---
 
 ## Achievements & Activities
 
-- **2nd place** — Odyssée de l'Objet provincial engineering competition (Alkalac)
-- **Finalist** — Hydro-Québec science fair (ongoing)
-- **Co-captain of programming** — School robotics team; won 2nd place in 9th grade against secondary & CEGEP schools
+- **2nd place, Odyssée de l'Objet:** provincial engineering competition, with Alkalac.
+- **Finalist, Hydro-Québec science fair:** with Alkalac (ongoing).
+- **Co-captain of programming, school robotics team:** we placed 2nd in 9th grade against secondary and CEGEP teams.
 
 ---
 
 ## Education
 
-**Collège Sainte-Anne de Lachine** — STEM Program `2021 – 2026`  
+**John Abbott College**, Pure & Applied Sciences `2026 – 2028`
 Montréal, QC
-**John Abbott College** – Pure & Applied Sciences `2026-2028`  
+
+**Collège Sainte-Anne de Lachine**, STEM Program `2021 – 2026`
 Montréal, QC
 
 ---
