@@ -56,7 +56,7 @@ A solar-powered weather station whose panel turns to follow the sun.
 A floating, solar-powered unit that checks a lake's pH and adds crushed limestone when the pH drops below 6.5. Built with Lucas Dauth.
 - An ESP32 reads a pH sensor and runs a NEMA23 stepper that turns a worm screw to dose the limestone.
 - The ESP32 also serves a web dashboard with live pH and the dosing history.
-- Finalist at the Hydro-Québec science fair (ongoing).
+- Provincial finalist at the Hydro-Québec science fair.
 
 ---
 
@@ -78,7 +78,7 @@ I built Discord bots for online communities and kept a five-star rating.
 ## Achievements & Activities
 
 - **2nd place, Odyssée de l'Objet:** provincial engineering competition, with Alkalac.
-- **Finalist, Hydro-Québec science fair:** with Alkalac (ongoing).
+- **Provincial finalist, Hydro-Québec science fair:** with Alkalac.
 - **Co-captain of programming, school robotics team:** we placed 2nd in 9th grade against secondary and CEGEP teams.
 
 ---
